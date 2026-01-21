@@ -5,7 +5,9 @@ import DbSingleton.DatabaseConnection;
 import java.sql.Connection;
 
 public class ServiceTwo {
+    DatabaseConnection conn;
     public void useDb(){
-        Connection conn = DatabaseConnection.getInstance();
-        System.out.println(conn.hashCode());    }
+        conn = DatabaseConnection.getInstance();
+        System.out.println(conn.hashCode());
+    }
 }

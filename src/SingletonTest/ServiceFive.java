@@ -5,8 +5,10 @@ import DbSingleton.DatabaseConnection;
 import java.sql.Connection;
 
 public class ServiceFive {
+    private DatabaseConnection conn ;
+
     public void useDb(){
-        Connection conn = DatabaseConnection.getInstance();
+        conn = DatabaseConnection.getInstance();
         System.out.println(conn.hashCode());
     }
 }

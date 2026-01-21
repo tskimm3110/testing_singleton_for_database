@@ -7,11 +7,13 @@ import java.sql.SQLException;
 
 public class DatabaseConnection {
     private static Connection conn;
-    public static Connection getInstance(){
-        if(conn == null){
+    private static DatabaseConnection instance;
+    public static DatabaseConnection getInstance(){
+        if(instance == null){
             init();
+            instance = new DatabaseConnection();
         }
-        return conn;
+        return instance;
     }
     private DatabaseConnection(){};
     public static void init(){
